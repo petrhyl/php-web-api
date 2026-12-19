@@ -2,7 +2,6 @@
 
 namespace WebApiCore\Configuration;
 
-use ReflectionClass;
 use WebApiCore\Util\Constants;
 use WebApiCore\Util\Converter;
 
@@ -26,7 +25,7 @@ class ConfigurationManager
     }
 
     /**
-     * @param string $className name of the class that will be configured with the configuration data from a section of the configuration data array given by the $configurationPath
+     * @param string $class name of the class that will be configured with the configuration data from a section of the configuration data array given by the $configurationPath
      * @param string $configurationPath string that contains keys that will be used to get nested array from the configuration data array
      * * each kye in the $path has to be separated by {@see WebApiCore\Configuration\ConfigurationSource::CONFIGURATION_PATH_DELIMITER}
      * @return object instance of the class that was configured with the configuration data from the configuration path
