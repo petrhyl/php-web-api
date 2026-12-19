@@ -11,7 +11,7 @@ class Converter
      * @param $class class name that the `Converter` converts the array to its instance. The class must not have constructor with parameters.
      * @param $assocArray associative array which keys will be converted as property names of the given class
      * @return object of type of provided class
-     * @throws Exception if it is not posible convert provided array into required object
+     * @throws \Exception if it is not posible convert provided array into required object
      */
     public static function convertAssocArrayToObject(string $class, array $assocArray): object
     {

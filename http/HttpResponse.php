@@ -11,7 +11,7 @@ class HttpResponse
      * @param array $headers an array of headers defined as strings
      */
     public function __construct(
-        public mixed $data = null,
+        public ?mixed $data = null,
         public int $statusCode = 200,
         public ?array $error = null,
         public array $headers = []
