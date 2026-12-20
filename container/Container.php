@@ -127,7 +127,7 @@ class Container
         return true;
     }
 
-    public function isClassNameAdded($className): bool
+    public function isClassNameAdded(string $className): bool
     {
         return array_key_exists($className, $this->descriptors);
     }
